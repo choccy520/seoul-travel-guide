@@ -1,0 +1,20 @@
+/* Static fallback content for embedded browsers that skip inline JavaScript. */
+.map-fallback{position:absolute;inset:0;overflow:hidden;border-radius:12px}
+.map-fallback>svg{position:absolute;inset:0;width:100%;height:100%}
+.fallback-map-note{position:absolute;right:5px;top:5px;font-size:10px;letter-spacing:1px;color:#8b647b}
+.fallback-map-node{position:absolute;transform:translate(-50%,-50%);z-index:1;width:92px;text-align:center;text-decoration:none;color:#856b7a;font-size:11px;line-height:1.45}
+.fallback-map-node:before{content:"";display:block;width:9px;height:9px;border:2px solid #fff4fa;border-radius:50%;background:#9c9298;box-shadow:0 0 0 1px #bdaab4;margin:0 auto 5px}
+.fallback-map-node small{display:block;font-size:9px}
+.fallback-palace{left:33%;top:13%}.fallback-bukchon{left:59%;top:13%}.fallback-yeonnam{left:13%;top:37%}
+.fallback-hotel{left:46%;top:45%;width:120px;color:#a91c5e;font-weight:700}
+.fallback-hotel:before{width:13px;height:13px;background:#4d1934;box-shadow:0 0 0 4px #f14b9822}
+.fallback-ikseon{left:73%;top:33%}.fallback-hongdae{left:15%;top:65%}
+.fallback-myeongdong{left:37%;top:66%;color:#a91c5e;font-weight:700}
+.fallback-myeongdong:before{background:#e43d88;box-shadow:0 0 0 4px #f14b9822}
+.fallback-seongsu{left:85%;top:53%}.fallback-coex{left:84%;top:88%}
+.flight-fallback{display:grid;gap:12px;margin-top:16px}
+.flight-fallback>article{padding:15px 17px;border:1px solid var(--border);border-radius:14px;background:#fffafd}
+.flight-fallback h3{font-size:16px;margin:0 0 7px}
+.flight-fallback p{font-size:12px;line-height:1.8;margin-top:5px;overflow-wrap:anywhere}
+@media(min-width:761px){.flight-fallback{grid-template-columns:1fr 1fr}.flight-fallback>article:last-child{grid-column:1/-1}}
+@media print{.flight-fallback{grid-template-columns:1fr 1fr}.flight-fallback>article{break-inside:avoid;padding:9px}}

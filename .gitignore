@@ -1,0 +1,38 @@
+# 环境
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# 构建与运行产物
+publish/
+publish-backup-*/
+qa/
+*.tgz
+*.log
+.playwright-cli/
+
+# build.py 产出的单文件 HTML
+江南Style三美巡礼·欧尼们的首尔吃逛旅行～.html
+首尔跨年5天4晚自由行.html
+
+# 内部过程笔记（含本机工作流记录，不对外）
+progress.md
+task_plan.md
+
+# 图片素材表
+assets/contact-sheet.jpg
+
+# 凭据与证书（绝不提交）
+oss-credentials.json
+*.key
+*.pem
+
+# 编辑器
+.DS_Store
+.idea/
+.vscode/
