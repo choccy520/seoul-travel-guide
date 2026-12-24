@@ -35,7 +35,7 @@ OLD_USER = "<RAM_USER>"
 POLICY_NAME = "<OSS_POLICY>"
 BUCKET = "<OSS_BUCKET>"
 DOMAIN = "<ROOT_DOMAIN>"
-UID = "1853560166647589"
+UID = "<ALIYUN_UID>"   # 阿里云账号 UID（RAM 策略 Resource 段需要）
 
 POLICY = {
     "Version": "1",
